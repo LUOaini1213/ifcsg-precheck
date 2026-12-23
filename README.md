@@ -42,7 +42,7 @@ Geometry is interpreted in SI metres only after its project length unit is verif
 
 ## Results
 
-The current measurement is the 2026-10-12 unit-aware run in [reports/review-20261012-units](reports/review-20261012-units/README.md) (checker commit `79ae5f9`; model, rule and source hashes plus dependency versions in its [provenance.json](reports/review-20261012-units/provenance.json)). Later code changes (PR #4 and the 2026-11-03 review fixes) touch only the command line's path and rule-presence guards, not the checks or derivations. A check is one applicable element × rule pair; it passes when the property is present with the expected type, value and verified unit.
+The current measurement is the 2026-10-12 unit-aware run in [reports/review-20261012-units](reports/review-20261012-units/README.md) (checker commit `79ae5f9`; model, rule and source hashes plus dependency versions in its [provenance.json](reports/review-20261012-units/provenance.json)). Later code changes add the HTML review workbench (PR #2) and the command line's path and rule-presence guards (PR #4 and the 2026-11-03 review fixes); the checking, unit, mapping and enrichment modules are unchanged since that run. A check is one applicable element × rule pair; it passes when the property is present with the expected type, value and verified unit.
 
 | Model (commit) | Elements | Element-rule checks | Pass before | Values filled | Pass after |
 |---|---:|---:|---:|---:|---:|
